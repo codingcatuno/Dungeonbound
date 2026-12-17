@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: dungeonbound
+    runtime: node
+    plan: free
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /
